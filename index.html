@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#2F4A3A">
   <title>DNCK DECORATION — Dekorasi Wedding, Lamaran, Ulang Tahun &amp; Pitonan</title>
-  <meta name="description" content="DNCK DECORATION — dekorasi wedding, lamaran, ulang tahun, pitonan, dan perpisahan. Lihat galeri, cek tanggal tersedia, dan pesan online.">
+  <meta name="description" content="DNCK DECORATION — dekorasi wedding, lamaran, ulang tahun, pitonan, dan perpisahan. Lihat katalog & galeri dekorasi, cek tanggal tersedia, dan pesan online.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DNCK DECORATION — Dekorasi Acara Butik">
   <meta property="og:description" content="Galeri dekorasi, cek tanggal tersedia (maks. 3 pemasangan/hari), dan pesan online.">
@@ -34,7 +34,7 @@
     try { var lg = JSON.parse(localStorage.getItem('dnck_logo') || '""'); if (lg) { var fl = document.querySelector('link[rel="icon"]'); fl.href = lg; fl.type = lg.slice(5, lg.indexOf(';')); } } catch (e) {}
   </script>
 
-  <link href="css/style.css?v=1.4.0" rel="stylesheet">
+  <link href="css/style.css?v=1.5.0" rel="stylesheet">
 </head>
 <body>
   <div id="topProgress" class="top-progress" aria-hidden="true"></div>
@@ -47,7 +47,8 @@
         <button type="button" class="c-brand" data-go="beranda" aria-label="DNCK DECORATION, ke beranda"><span class="js-logo-slot" hidden></span>DNCK DECORATION<span class="c-brand-dot" aria-hidden="true"></span></button>
         <nav class="c-topnav" aria-label="Navigasi utama">
           <button type="button" data-go="beranda">Beranda</button>
-          <button type="button" data-go="galeri">Galeri</button>
+          <button type="button" data-go="galeri">Katalog</button>
+          <button type="button" data-go="portofolio">Galeri</button>
           <button type="button" data-go="pesan">Pesan</button>
           <button type="button" data-go="kalender">Kalender</button>
           <button type="button" data-go="kontak">Kontak</button>
@@ -58,7 +59,8 @@
 
     <main id="clientMain" class="c-main" tabindex="-1">
       <section class="c-page active" id="pg-beranda" data-page="beranda" aria-label="Beranda"></section>
-      <section class="c-page" id="pg-galeri" data-page="galeri" aria-label="Galeri"></section>
+      <section class="c-page" id="pg-galeri" data-page="galeri" aria-label="Katalog dekorasi"></section>
+      <section class="c-page" id="pg-portofolio" data-page="portofolio" aria-label="Galeri dekorasi"></section>
       <section class="c-page" id="pg-pesan" data-page="pesan" aria-label="Pesan dekorasi"></section>
       <section class="c-page" id="pg-kalender" data-page="kalender" aria-label="Kalender ketersediaan"></section>
       <section class="c-page" id="pg-kontak" data-page="kontak" aria-label="Kontak"></section>
@@ -70,7 +72,8 @@
 
     <nav id="bottomNav" class="bottom-nav" aria-label="Navigasi bawah">
       <button type="button" data-go="beranda"><i data-ic="house"></i><span>Beranda</span></button>
-      <button type="button" data-go="galeri"><i data-ic="images"></i><span>Galeri</span></button>
+      <button type="button" data-go="galeri"><i data-ic="book-open"></i><span>Katalog</span></button>
+      <button type="button" data-go="portofolio"><i data-ic="images"></i><span>Galeri</span></button>
       <button type="button" data-go="pesan"><i data-ic="calendar-plus"></i><span>Pesan</span></button>
       <button type="button" data-go="kalender"><i data-ic="calendar-days"></i><span>Kalender</span></button>
       <button type="button" data-go="kontak"><i data-ic="circle-help"></i><span>Kontak</span></button>
@@ -89,7 +92,8 @@
         </div>
         <nav class="drawer-nav">
           <button type="button" data-go="beranda"><i data-ic="house"></i>Beranda</button>
-          <button type="button" data-go="galeri"><i data-ic="images"></i>Galeri Dekorasi</button>
+          <button type="button" data-go="galeri"><i data-ic="book-open"></i>Katalog &amp; Harga</button>
+          <button type="button" data-go="portofolio"><i data-ic="images"></i>Galeri Dekorasi</button>
           <button type="button" data-go="pesan"><i data-ic="calendar-plus"></i>Pesan Dekorasi</button>
           <button type="button" data-go="kalender"><i data-ic="calendar-days"></i>Cek Tanggal</button>
           <button type="button" data-go="kontak"><i data-ic="circle-help"></i>Kontak &amp; FAQ</button>
@@ -144,7 +148,8 @@
           <button type="button" data-ago="dashboard"><i data-ic="layout-dashboard"></i><span>Dashboard</span></button>
           <button type="button" data-ago="orders"><i data-ic="scroll-text"></i><span>Pesanan</span><b class="a-badge js-badge-orders" hidden></b></button>
           <button type="button" data-ago="kalender"><i data-ic="calendar-days"></i><span>Kalender</span></button>
-          <button type="button" data-ago="galeri"><i data-ic="images"></i><span>Galeri</span></button>
+          <button type="button" data-ago="galeri"><i data-ic="book-open"></i><span>Katalog</span></button>
+          <button type="button" data-ago="porto"><i data-ic="images"></i><span>Galeri Dekorasi</span></button>
           <button type="button" data-ago="kru"><i data-ic="users"></i><span>Kru</span></button>
           <button type="button" data-ago="laporan"><i data-ic="chart-column"></i><span>Laporan Keuangan</span></button>
           <button type="button" data-ago="pengaturan"><i data-ic="settings"></i><span>Pengaturan</span></button>
@@ -186,6 +191,6 @@
   <div id="toastStack" class="toast-stack" role="status" aria-live="polite"></div>
 
   <noscript><div style="padding:24px;text-align:center">Aktifkan JavaScript untuk menggunakan situs DNCK DECORATION.</div></noscript>
-  <script src="js/app.js?v=1.4.0"></script>
+  <script src="js/app.js?v=1.5.0"></script>
 </body>
 </html>
