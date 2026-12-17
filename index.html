@@ -34,7 +34,7 @@
     try { var lg = JSON.parse(localStorage.getItem('dnck_logo') || '""'); if (lg) { var fl = document.querySelector('link[rel="icon"]'); fl.href = lg; fl.type = lg.slice(5, lg.indexOf(';')); } } catch (e) {}
   </script>
 
-  <link href="css/style.css?v=1.6.1" rel="stylesheet">
+  <link href="css/style.css?v=1.7.0" rel="stylesheet">
 </head>
 <body>
   <div id="topProgress" class="top-progress" aria-hidden="true"></div>
@@ -66,6 +66,7 @@
       <section class="c-page" id="pg-kontak" data-page="kontak" aria-label="Kontak"></section>
       <section class="c-page" id="pg-sukses" data-page="sukses" aria-label="Pesanan diterima"></section>
       <section class="c-page" id="pg-verifikasi" data-page="verifikasi" aria-label="Verifikasi kwitansi"></section>
+      <section class="c-page" id="pg-kru" data-page="kru" aria-label="Jadwal kru"></section>
     </main>
 
     <div id="bookingBar" class="booking-bar" hidden></div>
@@ -102,6 +103,7 @@
         </nav>
         <div class="drawer-foot">
           <button type="button" class="drawer-row" data-act="theme"><i data-ic="moon"></i><span class="js-theme-label">Mode Gelap</span></button>
+          <button type="button" class="drawer-row muted" data-go="kru"><i data-ic="hard-hat"></i>Jadwal Kru</button>
           <button type="button" class="drawer-row muted" data-act="open-admin"><i data-ic="lock"></i>Masuk Admin</button>
         </div>
       </aside>
@@ -191,6 +193,6 @@
   <div id="toastStack" class="toast-stack" role="status" aria-live="polite"></div>
 
   <noscript><div style="padding:24px;text-align:center">Aktifkan JavaScript untuk menggunakan situs DNCK DECORATION.</div></noscript>
-  <script src="js/app.js?v=1.6.1"></script>
+  <script src="js/app.js?v=1.7.0"></script>
 </body>
 </html>
