@@ -7,7 +7,7 @@
    • API Google Apps Script & foto TIDAK disentuh (data selalu segar dari aplikasi).
    VERSION diisi otomatis oleh build.py.
    ========================================================================== */
-const VERSION = '1.9.1';
+const VERSION = '1.9.2';
 const CORE = 'dnck-core-' + VERSION;
 const CDN = 'dnck-cdn';
 const PRECACHE = [
