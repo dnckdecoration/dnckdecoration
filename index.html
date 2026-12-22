@@ -34,7 +34,7 @@
     try { var lg = JSON.parse(localStorage.getItem('dnck_logo') || '""'); if (lg) { var fl = document.querySelector('link[rel="icon"]'); fl.href = lg; fl.type = lg.slice(5, lg.indexOf(';')); } } catch (e) {}
   </script>
 
-  <link href="css/style.css?v=1.10.0" rel="stylesheet">
+  <link href="css/style.css?v=1.11.0" rel="stylesheet">
 </head>
 <body>
   <div id="topProgress" class="top-progress" aria-hidden="true"></div>
@@ -149,6 +149,7 @@
         <nav class="a-nav" id="aNav">
           <button type="button" data-ago="dashboard"><i data-ic="layout-dashboard"></i><span>Dashboard</span></button>
           <button type="button" data-ago="orders"><i data-ic="scroll-text"></i><span>Pesanan</span><b class="a-badge js-badge-orders" hidden></b></button>
+          <button type="button" data-ago="link"><i data-ic="link"></i><span>Link Pemesanan</span></button>
           <button type="button" data-ago="kalender"><i data-ic="calendar-days"></i><span>Kalender</span></button>
           <button type="button" data-ago="galeri"><i data-ic="book-open"></i><span>Katalog</span></button>
           <button type="button" data-ago="porto"><i data-ic="images"></i><span>Galeri Dekorasi</span></button>
@@ -194,6 +195,6 @@
   <div id="toastStack" class="toast-stack" role="status" aria-live="polite"></div>
 
   <noscript><div style="padding:24px;text-align:center">Aktifkan JavaScript untuk menggunakan situs DNCK DECORATION.</div></noscript>
-  <script src="js/app.js?v=1.10.0"></script>
+  <script src="js/app.js?v=1.11.0"></script>
 </body>
 </html>
